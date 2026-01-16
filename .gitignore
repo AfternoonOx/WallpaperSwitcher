@@ -1,0 +1,6 @@
+build
+dist
+state.json
+*.exe
+Images/*
+__pycache__/
